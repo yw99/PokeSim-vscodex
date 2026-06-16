@@ -1,0 +1,7 @@
+interface:
+  display_name: "宝可梦文字冒险"
+  short_description: "中文默认、中英双语宝可梦文字冒险与VS Code状态面板"
+  brand_color: "#FACC15"
+  default_prompt: "使用 $pokemon-text-adventure 开启或继续宝可梦文字冒险；默认中文，也可切换 English，并同步 VS Code 可视化状态面板。"
+policy:
+  allow_implicit_invocation: true

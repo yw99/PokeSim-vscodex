@@ -1,0 +1,91 @@
+{
+  "campaign_name": "",
+  "language": "zh-CN",
+  "dashboard_style": {
+    "visible_text": "keywords-and-short-phrases",
+    "bond_scale": ["陌生", "初识", "信任", "亲近", "默契"],
+    "condition_scale": ["精神", "稳定", "紧张", "疲惫", "警惕", "受伤", "恢复中"],
+    "item_rule": "dashboard不显示道具栏；故事中获得的重要特殊/宝可梦相关道具仍记录在inventory.special_items或inventory.key_items",
+    "task_rule": "dashboard只显示未完成、当前可行动的任务/委托/谜团；已完成、已解决、结案内容归档到session-log或event_chain",
+    "label_rule": "dashboard列表不显示hashtags或自由标签列；当前条目排在最上方且当前标红；状态词只显示当前/待发生，其他状态保留在state和日志但不显示",
+    "visibility_rule": "已发生/当前可见/当前可行动",
+    "hidden_rule": "未发生、未揭示、远期伏笔只写入story-bible.md或world-clock.md"
+  },
+  "narrative": {
+    "mode": "milestone_biography",
+    "granularity": "milestone",
+    "choice_level": "route",
+    "target_length": "1200-1800 zh chars or 900-1400 English words by language",
+    "choice_count": "2-4",
+    "choice_format": "ABCD",
+    "choice_min": 2,
+    "choice_max": 4,
+    "choice_rule": "mutually-exclusive-major",
+    "response_pipeline": "story_first",
+    "update_timing": "after_story",
+    "context_strategy": "minimal_active_context",
+    "final_response_policy": "repeat_story_after_sync"
+  },
+  "region": "",
+  "continuity": "original-trainer parallel adventure",
+  "tone": [],
+  "trainer": {
+    "name": "",
+    "pronouns": "",
+    "gender": "",
+    "age_band": "",
+    "personality": [],
+    "hometown": "",
+    "goal": "",
+    "current_location": "",
+    "travel_status": ""
+  },
+  "party": [],
+  "storage": [],
+  "rival": {
+    "name": "",
+    "pronouns": "",
+    "gender": "",
+    "personality": [],
+    "relationship": "",
+    "current_location": "",
+    "progress": []
+  },
+  "companions": [],
+  "progress": {
+    "badge_plan": [],
+    "badges": [],
+    "trials": [],
+    "contest_ranks": [],
+    "school_progress": []
+  },
+  "quests": {
+    "main": [],
+    "side": [],
+    "commissions": [],
+    "mysteries": []
+  },
+  "inventory": {
+    "poke_balls": 0,
+    "potions": 0,
+    "special_items": [],
+    "key_items": [],
+    "story_items": []
+  },
+  "known_information": {
+    "facts": [],
+    "rumors": [],
+    "mysteries": []
+  },
+  "event_chain": [],
+  "world": {
+    "date": "",
+    "time_of_day": "",
+    "weather": "",
+    "news": [],
+    "factions": [],
+    "pending_consequences": []
+  },
+  "next_hooks": [],
+  "last_updated": ""
+}

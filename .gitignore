@@ -1,0 +1,11 @@
+# Local campaign saves
+pokemon-campaigns/
+
+# Alternate local Claude skill copy
+.claude/
+
+# OS/editor/cache files
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
